@@ -56,8 +56,14 @@
 
 .header-nav__phone {
     display: none;
+    button {
+        background: none;
+        border: none;
+    }
 }
 
 .header-nav__close {
     display: none;
+
+    
 }
